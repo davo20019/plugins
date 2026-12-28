@@ -15,6 +15,7 @@ catalogue that lists them. Add it once, then install any plugin as `<plugin>@dav
 | Plugin | What it does | Install |
 |---|---|---|
 | [building-3d-replicas](https://github.com/davo20019/building-3d-replicas) | Exact 3D replicas of real objects from photos: code-CAD, cameras fitted to the photos, measurement, headless Blender, GLB | Claude Code: `/plugin install building-3d-replicas@davo20019`<br>Codex: `codex plugin add building-3d-replicas@davo20019` |
+| [bodyreadout](https://github.com/davo20019/bodyreadout-plugin) | Connect to reports shared by your phone through BodyReadout for Mac. Requires the AI Assistants feature. | Claude Code: `/plugin install bodyreadout@davo20019`<br>Codex: `codex plugin add bodyreadout@davo20019` |
 
 Updates: `claude plugin update <plugin>@davo20019` in Claude Code (or turn on auto-update for this
 marketplace in `/plugin`); `codex plugin marketplace upgrade` then reinstall in Codex.
